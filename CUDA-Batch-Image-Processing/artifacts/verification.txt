@@ -1,0 +1,2 @@
+Verified inversion and brightness for 500 images successfully.
+Verified Gaussian blur and Sobel edge detection for 500 images successfully.

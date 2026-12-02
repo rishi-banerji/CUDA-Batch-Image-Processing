@@ -1,0 +1,9 @@
+CUDA Batch Image Processing
+============================
+
+Input images: 500
+invert: 500 output images
+brightness: 500 output images
+blur: 500 output images
+sobel: 500 output images
+Total output images: 2000
